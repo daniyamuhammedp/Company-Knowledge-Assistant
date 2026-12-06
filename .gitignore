@@ -1,0 +1,19 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local data
+chroma/
+Daniya_Muhammed_Resume.pdf
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+secrets/
+secrets.*
+credentials.*
+*.pem
+*.key
+*.p12
+*.pfx
